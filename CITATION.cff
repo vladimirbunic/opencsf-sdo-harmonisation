@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this ontology, cross-walk matrix, or standardisation report, please cite it as below."
+title: "OpenCSF SDO Harmonisation: Converged Cyber-Physical and AI Security Control Ontology"
+version: 0.1.0-phase1-baseline
+date-released: 2026-12-19
+authors:
+  - family-names: "Bunic"
+    given-names: "Vladimir"
+    affiliation: "Global Converged Security Board Ltd"
+repository-code: "https://github.com/gcsb-uk/opencsf-sdo-harmonisation"
+license: CC-BY-4.0
+keywords:
+  - StandICT.eu 2029
+  - SICT_OC4-1033
+  - ISO/IEC 27001
+  - IEC 62443
+  - ISO/IEC 42001
+  - JSON-LD
+  - SHACL

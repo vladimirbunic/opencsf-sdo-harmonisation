@@ -1,0 +1,34 @@
+{
+  "title": "OpenCSF SDO Harmonisation: Converged Cyber-Physical and AI Security Control Ontology & Cross-Walk (StandICT.eu 2029 SICT_OC4-1033)",
+  "upload_type": "dataset",
+  "description": "Machine-readable JSON-LD / OWL / SHACL vocabularies and 50-control cross-walk mappings harmonising ISO/IEC 27001/27002, IEC 62443, ISO/IEC 42001, ETSI EN 303 645, and W3C DPV/VC standards in support of NIS2, CRA, DORA, and the EU AI Act.",
+  "creators": [
+    {
+      "name": "Bunic, Vladimir",
+      "affiliation": "Global Converged Security Board Ltd (gcsb.uk)"
+    }
+  ],
+  "keywords": [
+    "StandICT.eu 2029",
+    "ICT Standardisation",
+    "Cyber-Physical Security",
+    "ISO/IEC 27001",
+    "IEC 62443",
+    "ISO/IEC 42001",
+    "JSON-LD",
+    "OWL",
+    "SHACL",
+    "NIS2",
+    "EU AI Act",
+    "Cyber Resilience Act"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/gcsb-uk/opencsf-sdo-harmonisation",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
