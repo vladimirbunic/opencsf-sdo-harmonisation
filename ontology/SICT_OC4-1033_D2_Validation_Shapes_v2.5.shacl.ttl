@@ -1,0 +1,21 @@
+# OpenCSF Deliverable D2 | Version 2.5 | Ontology 1.0.2-D2-50Controls-v2.5
+# Apache-2.0 | Structural constraints; normative clause-level review is separate.
+@prefix csf: <https://gcsb.uk/ns/csf#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+csf:HarmonisedControlShape a sh:NodeShape ; sh:targetClass csf:HarmonisedControl ;
+ sh:property [ sh:path csf:belongsToDomain ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ;
+ sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path csf:mapsToITStandard ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path csf:mapsToOTStandard ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path csf:mapsToAIStandard ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path csf:mapsToEuropeanSDO ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path csf:supportsRegulation ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path csf:requiredEvidenceArtifact ; sh:minCount 1 ; sh:datatype xsd:string ] .
+
+csf:ComplianceAttestationShape a sh:NodeShape ; sh:targetClass csf:ComplianceAttestation ;
+ sh:property [ sh:path csf:verifiesControl ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ;
+ sh:property [ sh:path csf:evidenceDigestSha256 ; sh:minCount 1 ; sh:datatype xsd:string ; sh:pattern "^[a-fA-F0-9]{64}$" ] ;
+ sh:property [ sh:path csf:assessedAt ; sh:minCount 1 ; sh:datatype xsd:dateTime ] .
