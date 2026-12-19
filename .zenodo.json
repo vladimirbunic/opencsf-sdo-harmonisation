@@ -1,34 +1,53 @@
 {
-  "title": "OpenCSF SDO Harmonisation: Converged Cyber-Physical and AI Security Control Ontology & Cross-Walk (StandICT.eu 2029 SICT_OC4-1033)",
+  "title": "OpenCSF-SDO-Harmonisation: 50-Control Semantic Ontology, SHACL Shapes, and EU Regulatory Cross-Walk Matrix (Deliverable D2 v2.5)",
+  "version": "1.0.2-D2-50Controls-v2.5",
+  "publication_date": "2026-12-19",
   "upload_type": "dataset",
-  "description": "Machine-readable JSON-LD / OWL / SHACL vocabularies and 50-control cross-walk mappings harmonising ISO/IEC 27001/27002, IEC 62443, ISO/IEC 42001, ETSI EN 303 645, and W3C DPV/VC standards in support of NIS2, CRA, DORA, and the EU AI Act.",
+  "description": "<p>Deliverable D2 (v2.5) of the EU Horizon Europe StandICT.eu 2029 Open Call 4 Fellowship (Grant Ref: <code>SICT_OC4-1033</code>, hosted by Global Converged Security Board Ltd, PIC 859449974) provides a 50-control semantic ontology (JSON-LD / OWL 2), W3C SHACL validation shapes (Turtle), release verification documentation, and cross-walk matrices (XLSX/PDF) harmonising international SDO standards (ISO/IEC 27001/27002, ISO/IEC 42001, IEC 62443, ISO/IEC 17024/17065, ETSI EN 303 645, W3C DID/VC 2.0 &amp; DPV) with European Union legislation: NIS2 (Directive (EU) 2022/2555), Cyber Resilience Act (Regulation (EU) 2024/2847), DORA (Regulation (EU) 2022/2554 &amp; Delegated Regulation (EU) 2024/1774), EU AI Act (Regulation (EU) 2024/1689), CER Directive (Directive (EU) 2022/2557), GDPR (Regulation (EU) 2016/679), and eIDAS 2.0 (Regulation (EU) 2024/1183).</p><p><strong>Licensing:</strong> Documentation, JSON-LD ontology, and cross-walk matrices are licensed under CC-BY-4.0. W3C SHACL validation shapes (<code>shacl/*.shacl.ttl</code>) are licensed under Apache-2.0.</p><p><strong>Normative Verification Governance Note:</strong> Structural SHACL conformance (<code>sh:conforms = True</code>) and EU legislative citations (EUR-Lex) are verified at Deliverable D2 release (2026-12-19); clause-level SDO committee verification against licensed ISO/IEC and IEC working drafts is scheduled for Phase 3 (Months 6\u20137, 2027) via BSI IST/33, ART/1, and GEL/65/1.</p>",
   "creators": [
     {
       "name": "Bunic, Vladimir",
       "affiliation": "Global Converged Security Board Ltd (gcsb.uk)"
     }
   ],
+  "access_right": "open",
+  "license": "CC-BY-4.0",
   "keywords": [
+    "OpenCSF-SDO-Harmonisation",
     "StandICT.eu 2029",
-    "ICT Standardisation",
-    "Cyber-Physical Security",
-    "ISO/IEC 27001",
-    "IEC 62443",
-    "ISO/IEC 42001",
+    "SICT_OC4-1033",
     "JSON-LD",
-    "OWL",
     "SHACL",
     "NIS2",
+    "Cyber Resilience Act",
+    "DORA",
     "EU AI Act",
-    "Cyber Resilience Act"
+    "CER Directive",
+    "GDPR",
+    "eIDAS 2.0",
+    "ISO/IEC 27001",
+    "ISO/IEC 42001",
+    "IEC 62443"
   ],
-  "license": "cc-by-4.0",
-  "access_right": "open",
   "related_identifiers": [
     {
-      "identifier": "https://github.com/gcsb-uk/opencsf-sdo-harmonisation",
+      "identifier": "https://github.com/vladimirbunic/opencsf-sdo-harmonisation",
       "relation": "isSupplementTo",
+      "resource_type": "software",
       "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25412171",
+      "relation": "isVersionOf",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25412172",
+      "relation": "continues",
+      "resource_type": "dataset",
+      "scheme": "doi"
     }
-  ]
+  ],
+  "notes": "Dual-licensed release under StandICT.eu 2029 Open Call 4 (SICT_OC4-1033): Documentation, ontology, and cross-walk matrices are licensed under CC-BY-4.0; SHACL validation shapes (shacl/*.shacl.ttl) are licensed under Apache-2.0."
 }

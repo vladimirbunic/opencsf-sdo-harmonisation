@@ -1,19 +1,50 @@
 cff-version: 1.2.0
-message: "If you use this ontology, cross-walk matrix, or standardisation report, please cite it as below."
-title: "OpenCSF SDO Harmonisation: Converged Cyber-Physical and AI Security Control Ontology"
-version: 0.1.0-phase1-baseline
-date-released: 2026-12-19
+message: "If you use the OpenCSF-SDO-Harmonisation ontology, SHACL shapes, or cross-walk matrices, please cite this work using the metadata below."
+title: "OpenCSF-SDO-Harmonisation: 50-Control Semantic Ontology, SHACL Shapes, and EU Regulatory Cross-Walk Matrix (Deliverable D2 v2.5)"
+version: "1.0.2-D2-50Controls-v2.5"
+date-released: "2026-12-19"
+abstract: >-
+  Deliverable D2 (v2.5) of the StandICT.eu 2029 Open Call 4 Fellowship (SICT_OC4-1033)
+  provides a machine-readable JSON-LD / OWL 2 ontology, W3C SHACL validation shapes,
+  and a 50-control semantic mapping matrix harmonising international SDO standards
+  (ISO/IEC 27001/27002, ISO/IEC 42001, IEC 62443, ISO/IEC 17024/17065, ETSI EN 303 645,
+  W3C DID/VC 2.0 & DPV) with European Union legislation (NIS2, CRA, DORA, EU AI Act,
+  CER Directive, GDPR, and eIDAS 2.0).
 authors:
   - family-names: "Bunic"
     given-names: "Vladimir"
-    affiliation: "Global Converged Security Board Ltd"
-repository-code: "https://github.com/gcsb-uk/opencsf-sdo-harmonisation"
-license: CC-BY-4.0
+    name-particle: "Prof. Dr."
+    affiliation: "Global Converged Security Board Ltd (gcsb.uk)"
+repository-code: "https://github.com/vladimirbunic/opencsf-sdo-harmonisation"
+url: "https://github.com/vladimirbunic/opencsf-sdo-harmonisation"
+doi: "10.5281/zenodo.25412171"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25412171"
+    description: "Zenodo Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25412172"
+    description: "Zenodo Phase 1 Historical DOI (Deliverable D1 / v0.1.0-phase1-baseline)"
+  - type: url
+    value: "https://github.com/vladimirbunic/opencsf-sdo-harmonisation"
+    description: "Canonical GitHub repository"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
 keywords:
   - StandICT.eu 2029
   - SICT_OC4-1033
-  - ISO/IEC 27001
-  - IEC 62443
-  - ISO/IEC 42001
+  - Cyber-Physical Security
+  - Ontology
   - JSON-LD
   - SHACL
+  - NIS2
+  - Cyber Resilience Act
+  - DORA
+  - EU AI Act
+  - CER Directive
+  - GDPR
+  - eIDAS 2.0
+  - ISO/IEC 27001
+  - ISO/IEC 42001
+  - IEC 62443
