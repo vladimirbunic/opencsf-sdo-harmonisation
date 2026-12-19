@@ -1,5 +1,5 @@
 # OpenCSF SDO Harmonisation (`opencsf-sdo-harmonisation`)
-[![DOI](https://zenodo.org)](https://doi.org)
+[![DOI](https://zenodo.org/badge/github/1503044690.svg)](https://doi.org/10.5281/zenodo.25412171)
 
 **Harmonising Converged Cyber-Physical and AI Security Controls in European ICT Standardisation**  
 *EU Horizon Europe StandICT.eu 2029 Fellowship — Open Call 4 (`SICT_OC4-1033`)*
