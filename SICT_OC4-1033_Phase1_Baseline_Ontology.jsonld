@@ -1,0 +1,99 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "csf": "https://gcsb.uk/ns/csf#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "dpv": "https://w3id.org/dpv#",
+    "iso27002": "https://gcsb.uk/ns/ref/iso27002#",
+    "iec62443": "https://gcsb.uk/ns/ref/iec62443#",
+    "iso42001": "https://gcsb.uk/ns/ref/iso42001#",
+    "etsi303645": "https://gcsb.uk/ns/ref/etsi303645#",
+    "euReg": "https://gcsb.uk/ns/ref/eu-regulation#"
+  },
+  "@id": "https://gcsb.uk/ns/csf/phase1-baseline-ontology",
+  "@type": "owl:Ontology",
+  "dcterms:title": "Converged Cyber-Physical and AI Security Control Ontology (Phase 1 Baseline)",
+  "dcterms:description": "Machine-readable semantic vocabulary harmonising IT cybersecurity, OT/ICS security, physical access security, and AI governance controls for StandICT.eu 2029 fellowship SICT_OC4-1033.",
+  "dcterms:creator": "Prof. Dr. Vladimir Bunic (Global Converged Security Board Ltd)",
+  "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+  "owl:versionInfo": "0.1.0-phase1-baseline",
+  "@graph": [
+    {
+      "@id": "csf:ConvergedControl",
+      "@type": "owl:Class",
+      "rdfs:label": "Converged Security Control",
+      "rdfs:comment": "A normative control bridging cyber, physical, OT/ICS, and AI governance requirements."
+    },
+    {
+      "@id": "csf:DomainGovernanceRisk",
+      "@type": "csf:ControlDomain",
+      "rdfs:label": "Domain 1: Converged Governance, Risk & Competence (ISO/IEC 17024)"
+    },
+    {
+      "@id": "csf:DomainIdentityPhysical",
+      "@type": "csf:ControlDomain",
+      "rdfs:label": "Domain 2: Unified Identity, Credentialing & Physical Perimeter Access"
+    },
+    {
+      "@id": "csf:DomainCyberOT",
+      "@type": "csf:ControlDomain",
+      "rdfs:label": "Domain 3: Network, Cloud & OT/ICS Zone-Conduit Resilience"
+    },
+    {
+      "@id": "csf:DomainAIGovernance",
+      "@type": "csf:ControlDomain",
+      "rdfs:label": "Domain 4: Trustworthy AI & Cyber-Physical Telemetry Assurance"
+    },
+    {
+      "@id": "csf:DomainIncidentSupplyChain",
+      "@type": "csf:ControlDomain",
+      "rdfs:label": "Domain 5: Vulnerability Handling, SBOM Provenance & Incident Response"
+    },
+    {
+      "@id": "csf:CSF-CTRL-001",
+      "@type": "csf:ConvergedControl",
+      "csf:inDomain": {
+        "@id": "csf:DomainIdentityPhysical"
+      },
+      "rdfs:label": "Unified Cyber-Physical Identity & Zone Access Binding",
+      "dcterms:description": "Cryptographically binds physical facility access events with logical IT/OT session authentication and privilege elevation.",
+      "csf:mapsToStandard": [
+        "iso27002:A.5.15",
+        "iso27002:A.7.2",
+        "iec62443:FR1-SR1.1",
+        "etsi303645:Provision-5.1"
+      ],
+      "csf:supportsRegulation": [
+        "euReg:NIS2-Art21-2-i",
+        "euReg:DORA-Art9"
+      ],
+      "csf:requiresCompetenceRole": "ISO/IEC 17024 Converged Security Specialist"
+    },
+    {
+      "@id": "csf:CSF-CTRL-002",
+      "@type": "csf:ConvergedControl",
+      "csf:inDomain": {
+        "@id": "csf:DomainAIGovernance"
+      },
+      "rdfs:label": "Cyber-Physical AI Telemetry Integrity & Human-in-the-Loop Override",
+      "dcterms:description": "Ensures AI models processing physical/OT sensor streams validate input authenticity and enforce deterministic human override thresholds.",
+      "csf:mapsToStandard": [
+        "iso42001:A.6.2.6",
+        "iso42001:A.9.3",
+        "iec62443:FR3-SR3.1",
+        "iso27002:A.8.16"
+      ],
+      "csf:supportsRegulation": [
+        "euReg:EU-AI-Act-Art14",
+        "euReg:EU-AI-Act-Art15",
+        "euReg:CRA-AnnexI-PartI"
+      ],
+      "csf:requiresCompetenceRole": "ISO/IEC 17024 AI & Cyber-Physical Risk Assessor"
+    }
+  ]
+}
